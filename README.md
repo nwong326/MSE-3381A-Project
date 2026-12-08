@@ -18,7 +18,7 @@ Design and Kinematic Validation of an Offset Crank-Slider Punch-Press Mechanism
   - **Mandatory GenAI Disclosure:** Identifies tool(s), date(s), purpose, and verified/modified technical content (or explicitly states no GenAI was used)
   - **Formatting:** Max 20 single-spaced, single-column pages (excluding title page & appendices); Times New Roman; black font; all figures on Word canvases (`*.wmf`/`*.emf` preferred, or `*.png`) with captions in text boxes
 
-- [x]~~ **2. SolidWorks CAD Files & SolidWorks Motion Simulation (`*.sldasm`, `*.sldprt`)**~~
+- [x ]~~**2. SolidWorks CAD Files & SolidWorks Motion Simulation (`*.sldasm`, `*.sldprt`)**~~
   - Complete assembly and all part files matching the report's geometry, dimensions, and configuration
   - Verified to open cleanly with no missing components or broken file references
   - Functional motion study showing operation over several complete cycles
