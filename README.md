@@ -12,7 +12,7 @@ Design and Kinematic Validation of an Offset Crank-Slider Punch-Press Mechanism
 
 ## Required Deliverables Checklist
 
-- [ ] **1. Project Report (`*.docx`)**
+- [x] ~~**1. Project Report (`*.docx`)**~~
   - Documents design, synthesis, kinematic analysis, parameter rationale, and quantitative verification
   - Includes figures, dimensioned schematics, screenshots, calculations, and comparative plots
   - **Mandatory GenAI Disclosure:** Identifies tool(s), date(s), purpose, and verified/modified technical content (or explicitly states no GenAI was used)
@@ -24,10 +24,10 @@ Design and Kinematic Validation of an Offset Crank-Slider Punch-Press Mechanism
   - Functional motion study showing operation over several complete cycles
   - Packaged using SolidWorks **Pack and Go** so it runs on another computer without broken links or missing settings
 
-- [ ] **3. Source & Supporting Files (`*.ggb`, `*.m`, `*.fig`, `*.xlsx`, etc.)**
+- [x] ~~**3. Source & Supporting Files (`*.ggb`, `*.m`, `*.fig`, `*.xlsx`, etc.)**~~
   - All computational, plotting, and graphical files used for synthesis and validation (GeoGebra, MATLAB, Excel, etc.)
   - Contains the exact parameters and calculations used to generate the report's results
 
-- [ ] **4. Motion Video (`*.mp4`, `*.avi`, `*.mkv`, etc.)**
+- [x] ~~`**4. Motion Video (`*.mp4`, `*.avi`, `*.mkv`, etc.)**~~
   - Shows the complete mechanism operating over **at least two consecutive cycles**, including punch motion relative to the stock
   - Recorded via SolidWorks export or screen-capture software (no external camera recordings)
